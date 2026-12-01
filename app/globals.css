@@ -3,14 +3,15 @@
 
 
 
+
 @plugin "daisyui/theme" {
   name: "forest";
-  default: True;
-  prefersdark: True;
+  default: true;
+  prefersdark: true;
   color-scheme: "dark";
   --color-base-100: oklch(98% 0.003 247.858);
-  --color-base-200: oklch(86% 0.022 252.894);
-  --color-base-300: oklch(44% 0.043 257.281);
+  --color-base-200: oklch(92% 0.003 48.717);
+  --color-base-300: oklch(86% 0.005 56.366);
   --color-base-content: oklch(21% 0.006 56.043);
   --color-primary: #0C54A5;
   --color-primary-content: oklch(98% 0.003 247.858);

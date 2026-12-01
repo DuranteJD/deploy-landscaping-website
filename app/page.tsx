@@ -2,13 +2,14 @@ import Image from "next/image";
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 import Footer from "../components/Footer";
+import Services from "../components/Services";
 
 export default function Home() {
   return (
     <div>
       <Navbar />
       <Hero />
-      <section className="px-12 py-24 md:py-32">
+      <section className="px-12 py-12 md:py-16">
         <div className="mx-auto max-w-6xl text-center">
           <h2 className="text-sm font-bold uppercase tracking-[0.3em] text-neutral-600">
             About Us
@@ -19,15 +20,20 @@ export default function Home() {
               Experienced for Residential and Commercial
             </h3>
             <p className="mt-10">
-              We specialize in helping clients increase the value and beauty of
-              their homes by creating elegant outdoor living spaces. We create
-              beautiful yard designs by combining seasonal color, perennials,
-              landscaping, and maintenance. Our ultimate goal is to ensure that
-              you are completely satisfied with the end result of your project.
+              Carmelo’s Landscaping provides reliable landscaping, landscape
+              design, planting, and hardscaping services throughout Chester
+              County, Pennsylvania. From landscape installations and mulch to
+              seasonal cleanups and outdoor improvements, we help homeowners and
+              businesses enhance their properties with quality workmanship and
+              attention to detail.
+            </p>
+            <p className="mt-4 font-bold">
+              Proudly serving Coatesville, Downingtown, Exton, Chester Springs,
+              and surrounding areas.{" "}
             </p>
           </div>
 
-          <div className="mt-24 grid gap-16 md:mt-32 md:grid-cols-2 md:gap-20">
+          <div className="mt-16 grid gap-16 md:mt-24 md:grid-cols-2 md:gap-20">
             <div className="mx-auto max-w-lg">
               <h3 className=" text-2xl">We Care About the Details</h3>
               <p className="mt-10">
@@ -51,6 +57,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Services />
 
       {/* IMAGES */}
       <section className="">
