@@ -41,7 +41,7 @@ const services = [
 
 export default function Services() {
   return (
-    <section className="px-6 py-12 md:px-12 md:py-16">
+    <section className="px-6 py-12 md:px-12 md:py-24">
       <div className="mx-auto max-w-7xl">
         <div className="mb-16 text-center">
           <h2 className="text-sm font-bold uppercase tracking-[0.3em] text-neutral-600">
