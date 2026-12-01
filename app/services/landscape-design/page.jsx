@@ -90,10 +90,18 @@ const page = () => {
               together to create a cohesive look. From simple landscape updates
               to larger transformations, we can help you plan your next project.
             </p>
+
+            
             <p className="mt-6">
               Have an idea for your property? Contact us to discuss your vision
               and explore the possibilities.
             </p>
+           <button className='btn btn-primary rounded-none mt-6'> Quote Here </button>
+            <p className="mt-6">
+              Call Carmelo’s Landscaping at <a className='underline' href="tel:+16107622705">(610) 762-2705</a> or email us at <a className='underline' href="office@carmelolandscaping.com">office@carmelolandscaping.com</a> to discuss your landscape design ideas
+              and request a project estimate.
+            </p>
+  
           </div>
         </div>
       </section>

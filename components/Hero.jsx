@@ -19,7 +19,7 @@ const Hero = () => {
 in Chester County, PA. <a className='underline' href="tel:+16107622705">(610) 762-2705</a>
 
       </p>
-      <button className="btn btn-primary sm:btn-lg rounded-none">Get Started</button>
+      <button className="btn btn-primary sm:btn-lg rounded-none">Quote Here</button>
     </div>
   </div>
 </div>

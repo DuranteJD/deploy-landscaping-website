@@ -41,7 +41,7 @@ const services = [
 
 export default function Services() {
   return (
-    <section className="px-6 py-12 md:px-12 md:py-16 bg-base-200">
+    <section className="px-6 py-12 md:px-12 md:py-16">
       <div className="mx-auto max-w-7xl">
         <div className="mb-16 text-center">
           <h2 className="text-sm font-bold uppercase tracking-[0.3em] text-neutral-600">
@@ -53,9 +53,9 @@ export default function Services() {
           </p>
         </div>
 
-        <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+        <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8 ">
           {services.map((service) => (
-            <div key={service.title} className="flex flex-col">
+            <div key={service.title} className="flex flex-col ">
               {/* Image */}
              <div className="h-48 w-full overflow-hidden">
   <img

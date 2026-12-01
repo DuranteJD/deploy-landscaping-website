@@ -9,7 +9,8 @@ export default function Home() {
     <div>
       <Navbar />
       <Hero />
-      <section className="px-12 py-12 md:py-16">
+      <Services />
+      <section className="px-12 py-12 md:py-16 bg-base-200">
         <div className="mx-auto max-w-6xl text-center">
           <h2 className="text-sm font-bold uppercase tracking-[0.3em] text-neutral-600">
             About Us
@@ -17,7 +18,7 @@ export default function Home() {
 
           <div className="mx-auto mt-16 max-w-4xl">
             <h3 className="text-2xl md:text-[1.75rem]">
-              Experienced for Residential and Commercial
+              What We Do and Who We Serve
             </h3>
             <p className="mt-10">
               Carmelo’s Landscaping provides reliable landscaping, landscape
@@ -58,8 +59,6 @@ export default function Home() {
         </div>
       </section>
 
-      <Services />
-
       {/* IMAGES */}
       <section className="">
         {/* "No image open" state. Selecting another radio closes any open modal */}
@@ -72,7 +71,7 @@ export default function Home() {
         />
 
         {/* Thumbnails */}
-        <div className="grid grid-cols-1 sm:grid-cols-3">
+        <div className="grid grid-cols-1 sm:grid-cols-3 h-80">
           <label
             htmlFor="g-1"
             className="group relative block cursor-zoom-in overflow-hidden"

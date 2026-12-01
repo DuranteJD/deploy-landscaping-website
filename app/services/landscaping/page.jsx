@@ -87,10 +87,16 @@ const page = () => {
             ))}
           </ul>
 
+<div className="mx-auto mt-20 max-w-3xl">
           <p className="mx-auto mt-20 max-w-3xl">
             Every property is different. Contact us to discuss your project and
             find out how we can help improve your outdoor space.
           </p>
+         <button className='btn btn-primary rounded-none mt-6'> Quote Here </button>
+            <p className="mt-6">
+              Call Carmelo’s Landscaping at <a className='underline' href="tel:+16107622705">(610) 762-2705</a> or email us at <a className='underline' href="office@carmelolandscaping.com">office@carmelolandscaping.com</a> to request an estimate.
+            </p>
+            </div>
         </div>
       </section>
 
