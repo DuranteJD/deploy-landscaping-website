@@ -96,7 +96,7 @@ const page = () => {
               Have an idea for your property? Contact us to discuss your vision
               and explore the possibilities.
             </p>
-           <button className='btn btn-primary rounded-none mt-6'> Quote Here </button>
+             <a href="https://clienthub.getjobber.com/hubs/8d590961-883f-432b-8956-e69cda085007/public/requests/2327846/new" className='btn btn-primary rounded-none mt-6'> Get Quote </a>
             <p className="mt-6">
               Call Carmelo’s Landscaping at <a className='underline' href="tel:+16107622705">(610) 762-2705</a> or email us at <a className='underline' href="office@carmelolandscaping.com">office@carmelolandscaping.com</a> to discuss your landscape design ideas
               and request a project estimate.

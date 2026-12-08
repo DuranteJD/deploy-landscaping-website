@@ -66,7 +66,7 @@ export default function Services() {
 </div>
 
               {/* Heading */}
-              <h3 className="mt-8 text-2xl font-light uppercase text-neutral md:text-[1.75rem]">
+              <h3 className="mt-8 text-2xl uppercase text-neutral md:text-[1.75rem]">
                 {service.title}
               </h3>
 

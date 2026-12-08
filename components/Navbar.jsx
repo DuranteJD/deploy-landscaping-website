@@ -23,10 +23,6 @@ const Navbar = () => {
       href="/services/landscape-design">Design</Link></li>
         <li><Link
       href="/services/planting">Planting</Link></li>
-        <li><Link
-      href="/Reviews">Reviews</Link></li>
-        <li><Link
-      href="/About">About</Link></li>
       </ul>
     </div>
 
@@ -50,14 +46,10 @@ const Navbar = () => {
       href="/services/landscape-design">Design</Link></li>
         <li><Link
       href="/services/planting">Planting</Link></li>
-        <li><Link
-      href="/Reviews">Reviews</Link></li>
-        <li><Link
-      href="/About">About</Link></li>
     </ul>
   </div>
   <div className="navbar-end">
-    <button className='btn btn-primary rounded-none'> Quote Here </button>
+    <a href="https://clienthub.getjobber.com/hubs/8d590961-883f-432b-8956-e69cda085007/public/requests/2327846/new" className='btn btn-primary rounded-none'> Get Quote</a>
   </div>
 </div>
     </div>

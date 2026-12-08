@@ -18,8 +18,7 @@ const Hero = () => {
         Landscaping Services & Landscape Design 
 in Chester County, PA. <a className='underline' href="tel:+16107622705">(610) 762-2705</a>
 
-      </p>
-      <button className="btn btn-primary sm:btn-lg rounded-none">Quote Here</button>
+      </p>   <a href="https://clienthub.getjobber.com/hubs/8d590961-883f-432b-8956-e69cda085007/public/requests/2327846/new" ><button className="btn btn-primary sm:btn-lg rounded-none">Instant Quote</button></a>
     </div>
   </div>
 </div>

@@ -92,7 +92,7 @@ const page = () => {
             Every property is different. Contact us to discuss your project and
             find out how we can help improve your outdoor space.
           </p>
-         <button className='btn btn-primary rounded-none mt-6'> Quote Here </button>
+          <a href="https://clienthub.getjobber.com/hubs/8d590961-883f-432b-8956-e69cda085007/public/requests/2327846/new" className='btn btn-primary rounded-none mt-6'> Get Quote </a>
             <p className="mt-6">
               Call Carmelo’s Landscaping at <a className='underline' href="tel:+16107622705">(610) 762-2705</a> or email us at <a className='underline' href="office@carmelolandscaping.com">office@carmelolandscaping.com</a> to request an estimate.
             </p>
