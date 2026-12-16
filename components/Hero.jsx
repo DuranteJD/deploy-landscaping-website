@@ -13,7 +13,7 @@ const Hero = () => {
   <div className="hero-overlay bg-neutral/70"></div>
   <div className="hero-content text-neutral-content text-center">
     <div className="max-w-md">
-      <h1 className="mb-6 text-5xl font-bold">Carmelo's Landscaping</h1>
+      <h1 className="mb-6 text-5xl font-bold">Carmelo&apos;s Landscaping</h1>
       <p className="mb-8">
         Landscaping Services & Landscape Design 
 in Chester County, PA. <a className='underline' href="tel:+16107622705">(610) 762-2705</a>

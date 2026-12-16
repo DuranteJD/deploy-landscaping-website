@@ -1,10 +1,53 @@
 import Image from "next/image";
+import Script from "next/script";
 import Hero from "../components/Hero";
 import Services from "../components/Services";
+import { pageMetadata, site } from "@/lib/site";
+
+export const metadata = pageMetadata({
+  title: "Carmelo’s Landscaping | Landscaping in Chester County, PA",
+  description: site.description,
+  path: "/",
+});
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": `${site.url}/#business`,
+  name: site.name,
+  legalName: site.legalName,
+  description: site.description,
+  url: site.url,
+  telephone: site.phone,
+  email: site.email,
+  logo: `${site.url}/logo.webp`,
+  image: `${site.url}/og-image.jpg`,
+  areaServed: [
+    { "@type": "AdministrativeArea", name: site.county },
+    ...site.towns.map((town) => ({ "@type": "City", name: `${town}, PA` })),
+  ],
+  makesOffer: [
+    ["Landscaping", "/services/landscaping"],
+    ["Hardscaping & Outdoor Living", "/services/hardscaping"],
+    ["Landscape Design", "/services/landscape-design"],
+    ["Planting & Plant Installation", "/services/planting"],
+    ["Spring & Fall Cleanups", "/services/cleanups"],
+    ["Landscape Maintenance", "/services/maintenance"],
+  ].map(([name, path]) => ({
+    "@type": "Offer",
+    itemOffered: { "@type": "Service", name, url: `${site.url}${path}` },
+  })),
+};
 
 export default function Home() {
   return (
     <div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <Hero />
       <Services />
       <section className="px-10 py-12 md:py-24 bg-base-200">
@@ -57,10 +100,11 @@ export default function Home() {
       </section>
 
       <div className="py-24 px-10 blootrue-widget-0lTGlBfssJLd"></div>
-      <script
+      {/* Load after hydration: the widget adds attributes to the div above. */}
+      <Script
         src="https://api.blootrue.com/api/widgets/platform.js"
-        async
-      ></script>
+        strategy="afterInteractive"
+      />
     </div>
   );
 }

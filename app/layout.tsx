@@ -4,6 +4,7 @@ import "./globals.css";
 import Script from "next/script";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { site } from "@/lib/site";
 
 <Script
   src="https://api.blootrue.com/api/widgets/platform.js"
@@ -21,8 +22,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Carmelo Landscaping",
-  description: "Landscaping Services & Landscape Design in Chester County, PA.",
+  metadataBase: new URL(site.url),
+  title: site.name,
+  description: site.description,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -1,8 +1,12 @@
 import React from "react";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Hardscaping & Outdoor Living | Carmelo’s Landscaping",
-};
+  description:
+    "Patios, paver and stone walkways, garden paths, edging and hardscape repairs that add structure to your outdoor space in Chester County, PA.",
+  path: "/services/hardscaping",
+});
 
 const page = () => {
   const projects = [

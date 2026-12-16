@@ -1,10 +1,12 @@
 import React from "react";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Spring & Fall Cleanups | Carmelo’s Landscaping",
   description:
     "Seasonal cleanups that help keep your property neat and ready for the changing seasons.",
-};
+  path: "/services/cleanups",
+});
 
 const services = [
   "Leaf and debris removal",

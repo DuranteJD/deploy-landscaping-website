@@ -1,8 +1,12 @@
 import React from "react";
+import { pageMetadata } from "@/lib/site";
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Planting & Plant Installation | Carmelo’s Landscaping",
-};
+  description:
+    "Shrubs, perennials, small trees, foundation plantings and privacy screening, selected and installed for your property in Chester County, PA.",
+  path: "/services/planting",
+});
 
 const services = [
   "Shrub and ornamental plant installation",

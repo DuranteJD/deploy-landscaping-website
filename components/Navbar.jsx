@@ -73,14 +73,14 @@ const Navbar = () => {
           </div>
 
           {/* LOGO */}
-          <a href="/">
+          <Link href="/">
             <Image
               src="/logo.webp"
               alt="Carmelo’s Landscaping LLC home"
               width={150}
               height={50}
             />
-          </a>
+          </Link>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">
