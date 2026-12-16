@@ -1,13 +1,10 @@
 import Image from "next/image";
-import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
-import Footer from "../components/Footer";
 import Services from "../components/Services";
 
 export default function Home() {
   return (
     <div>
-      <Navbar />
       <Hero />
       <Services />
       <section className="px-10 py-12 md:py-24 bg-base-200">
@@ -64,8 +61,6 @@ export default function Home() {
         src="https://api.blootrue.com/api/widgets/platform.js"
         async
       ></script>
-
-      <Footer />
     </div>
   );
 }

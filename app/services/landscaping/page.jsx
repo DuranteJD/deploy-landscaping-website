@@ -1,6 +1,8 @@
 import React from "react";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+
+export const metadata = {
+  title: "Landscaping | Carmelo’s Landscaping",
+};
 
 const page = () => {
   const services = [
@@ -15,8 +17,6 @@ const page = () => {
 ];
   return (
       <div>
-      <Navbar />
-
       {/* Intro */}
       <section className="px-12 py-24 md:py-32">
         <div className="mx-auto max-w-6xl text-center">
@@ -49,7 +49,7 @@ const page = () => {
       <section>
         <img
           src="/Home-Page-Landscaping.jpeg"
-          alt="Landscaped yard with rock garden and walkway"
+          alt="Round flower beds edged in white stone beside a paver walkway"
           className="h-[300px] w-full object-cover md:h-[400px] lg:h-[500px]"
         />
       </section>
@@ -94,13 +94,11 @@ const page = () => {
           </p>
           <a href="https://clienthub.getjobber.com/hubs/8d590961-883f-432b-8956-e69cda085007/public/requests/2327846/new" className='btn btn-primary rounded-none mt-6'> Get Quote </a>
             <p className="mt-6">
-              Call Carmelo’s Landscaping at <a className='underline' href="tel:+16107622705">(610) 762-2705</a> or email us at <a className='underline' href="office@carmelolandscaping.com">office@carmelolandscaping.com</a> to request an estimate.
+              Call Carmelo’s Landscaping at <a className='underline' href="tel:+16107622705">(610) 762-2705</a> or email us at <a className='underline' href="mailto:office@carmelolandscaping.com">office@carmelolandscaping.com</a> to request an estimate.
             </p>
             </div>
         </div>
       </section>
-
-      <Footer />
     </div>
   );
 };

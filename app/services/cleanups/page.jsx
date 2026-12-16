@@ -1,0 +1,107 @@
+import React from "react";
+
+export const metadata = {
+  title: "Spring & Fall Cleanups | Carmelo’s Landscaping",
+  description:
+    "Seasonal cleanups that help keep your property neat and ready for the changing seasons.",
+};
+
+const services = [
+  "Leaf and debris removal",
+  "Landscape bed cleanup",
+  "Seasonal trimming",
+  "Cutting back appropriate plant growth",
+  "Preparing beds for fresh mulch",
+  "Preparing beds for new plantings",
+];
+
+const page = () => {
+  return (
+    <div>
+      {/* Intro */}
+      <section className="px-12 py-24 md:py-32">
+        <div className="mx-auto max-w-6xl text-center">
+          <h1 className="text-sm font-bold uppercase tracking-[0.3em] text-neutral-600">
+            Spring &amp; Fall Cleanups
+          </h1>
+
+          <div className="mx-auto mt-16 max-w-4xl">
+            <p className="text-2xl leading-relaxed md:text-[1.75rem]">
+              Seasonal cleanups help keep your property neat and ready for the
+              changing seasons.
+            </p>
+            <p className="mt-10">
+              Leaves, branches, and overgrown vegetation can build up
+              throughout the year, making outdoor areas look untidy.
+            </p>
+            <p className="mt-6">
+              We help homeowners and businesses restore a clean appearance and
+              prepare their landscapes for the season ahead.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Image band (reuses an existing photo) */}
+      <section>
+        <img
+          src="/leaf-removal.jpg"
+          alt="Autumn leaves on the ground"
+          className="h-[300px] w-full object-cover object-bottom md:h-[400px] lg:h-[500px]"
+        />
+      </section>
+
+      {/* Services list */}
+      <section className="px-12 py-24 md:py-32">
+        <div className="mx-auto max-w-6xl text-center">
+          <h2 className="text-2xl md:text-[1.75rem]">
+            Cleanup services can include:
+          </h2>
+
+          <ul className="mx-auto mt-16 grid max-w-4xl gap-x-12 gap-y-6 text-left md:grid-cols-2">
+            {services.map((service) => (
+              <li
+                key={service}
+                className="flex items-start gap-4 border-b border-base-300 pb-6"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  className="mt-1 h-5 w-5 shrink-0 text-[#6b8e23]"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  strokeWidth={2.5}
+                  aria-hidden="true"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M5 13l4 4L19 7"
+                  />
+                </svg>
+                <span>{service}</span>
+              </li>
+            ))}
+          </ul>
+
+          <div className="mx-auto mt-20 max-w-3xl">
+            <p>
+              Contact us to confirm availability for your property and
+              location.
+            </p>
+         <a href="https://clienthub.getjobber.com/hubs/8d590961-883f-432b-8956-e69cda085007/public/requests/2327846/new" className='btn btn-primary rounded-none mt-6'> Get Quote </a>
+            <p className="mt-6">
+              Call Carmelo’s Landscaping at{" "}
+              <a className="underline" href="tel:+16107622705">(610) 762-2705</a>{" "}
+              or email us at{" "}
+              <a className="underline" href="mailto:office@carmelolandscaping.com">office@carmelolandscaping.com</a>{" "}
+              to request a quote.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default page;
