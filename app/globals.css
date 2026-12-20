@@ -39,6 +39,15 @@
   --noise: 0;
 }
 
+/* Let long words (the hero heading, email addresses) wrap instead of
+   overflowing when a user enlarges text spacing (WCAG 1.4.12). This only
+   takes effect when a word would not otherwise fit. */
+h1,
+.hero-content p,
+a[href^="mailto:"] {
+  overflow-wrap: anywhere;
+}
+
 /* daisyUI removes the keyboard focus outline from menu links; put it back. */
 .menu a:focus-visible {
   outline: 2px solid currentColor;
