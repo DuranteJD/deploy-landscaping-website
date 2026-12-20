@@ -50,8 +50,8 @@ const page = () => {
       {/* Image band (optional, reuses a home page photo) */}
       <section>
         <img
-          src="/Home-Page-Hardscaping.jpeg"
-          alt="Paver patio and stepping stones set in gravel beside a garden bed"
+          src="/hardscaping.jpg"
+          alt="Flagstone patio with stone benches and a center planter, framed by trees and shade plants"
           className="h-[300px] w-full object-cover md:h-[400px] lg:h-[500px]"
         />
       </section>

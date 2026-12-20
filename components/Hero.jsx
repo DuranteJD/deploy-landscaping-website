@@ -7,7 +7,7 @@ const Hero = () => {
   className="hero min-h-[calc(100vh-4rem)]"
   style={{
     backgroundImage:
-      "url('/hero-image.avif')",
+      "url('/hardscaping.jpg')",
   }}
 >
   <div className="hero-overlay bg-neutral/70"></div>

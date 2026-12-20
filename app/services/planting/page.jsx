@@ -53,8 +53,8 @@ const page = () => {
       {/* Image band (optional, reuses a home page photo) */}
       <section>
         <img
-          src="/Home-Page-Planting.webp"
-          alt="Evergreens, foxgloves, and shrubs in a freshly mulched bed"
+          src="/planting.jpg"
+          alt="Black-eyed Susans, lavender and purple flowers planted along a white picket fence"
           className="h-[300px] w-full object-cover md:h-[400px] lg:h-[500px]"
         />
       </section>

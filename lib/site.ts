@@ -18,7 +18,7 @@ const ogImage = {
   width: 1200,
   height: 630,
   type: "image/jpeg",
-  alt: "Carmelo’s Landscaping logo above a paver patio and planted garden bed",
+  alt: "Carmelo’s Landscaping logo above a flagstone patio with stone benches, framed by trees",
 };
 
 /**

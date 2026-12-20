@@ -17,7 +17,6 @@ const page = () => {
         <h1 className="text-sm font-bold uppercase tracking-[0.3em] text-neutral-600">
           Privacy Policy
         </h1>
-        <p className="mt-6 font-bold">Draft: pending legal review</p>
         <p className="mt-2">Last updated December 15, 2026</p>
       </div>
 

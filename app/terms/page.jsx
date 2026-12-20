@@ -2,7 +2,6 @@ import React from "react";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/site";
 
-// DRAFT: have a lawyer review this page, then remove the draft notice below.
 
 export const metadata = pageMetadata({
   title: "Terms of Service | Carmelo’s Landscaping",
@@ -18,7 +17,6 @@ const page = () => {
         <h1 className="text-sm font-bold uppercase tracking-[0.3em] text-neutral-600">
           Terms of Service
         </h1>
-        <p className="mt-6 font-bold">Draft: pending legal review</p>
         <p className="mt-2">Last updated December 15, 2026</p>
       </div>
 

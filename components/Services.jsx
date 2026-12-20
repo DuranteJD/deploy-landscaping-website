@@ -3,8 +3,8 @@ import Link from "next/link";
 const services = [
     {
     title: "Landscaping",
-    image: "/Home-Page-Landscaping.jpeg",
-    alt: "Round flower beds edged in white stone beside a paver walkway",
+    image: "/landscaping.jpg",
+    alt: "Mowed lawn under tall shade trees beside a pond and planted beds",
     description:
       "From refreshing existing beds to larger renovations, we handle bed installation, mulch and decorative stone, shrub and hedge trimming, sod, and seasonal cleanups to bring your property back to life.",
     href: "/services/landscaping",
@@ -12,8 +12,8 @@ const services = [
   },
   {
     title: "Planting",
-    image: "/Home-Page-Planting.webp",
-    alt: "Evergreens, foxgloves, and shrubs in a freshly mulched bed",
+    image: "/planting.jpg",
+    alt: "Black-eyed Susans, lavender and purple flowers planted along a white picket fence",
     description:
       "The right plants change the look and feel of your property. We select and install shrubs, perennials, foundation plantings, and privacy screening that suit your sunlight, layout, and home.",
     href: "/services/planting",
@@ -21,8 +21,8 @@ const services = [
   },
     {
     title: "Landscape Design",
-    image: "/Home-Page-LandscapeDesign.jpg",
-    alt: "Garden with a lily pond, small waterfall, and patio seating among flower beds",
+    image: "/landscape-design.jpg",
+    alt: "Rock-lined stream bed with rounded evergreen shrubs and a red Japanese maple beside a stone house",
     description:
       "A beautiful landscape starts with a plan. We help you explore your property's layout, plant selection, and outdoor living concepts before installation begins, so the result fits your style and your budget.",
     href: "/services/landscape-design",
@@ -30,8 +30,8 @@ const services = [
   },
   {
     title: "Hardscaping",
-    image: "/Home-Page-Hardscaping.jpeg",
-    alt: "Paver patio and stepping stones set in gravel beside a garden bed",
+    image: "/hardscaping.jpg",
+    alt: "Flagstone patio with stone benches and a center planter, framed by trees and shade plants",
     description:
       "Patios, paver and stone walkways, garden paths, and decorative stone features add structure and function to your yard, creating outdoor spaces you will enjoy for many years.",
     href: "/services/hardscaping",
@@ -39,8 +39,8 @@ const services = [
   },
   {
     title: "Spring & Fall Cleanups",
-    image: "/lawn-2.webp",
-    alt: "Home with a striped lawn and mature trees",
+    image: "/leaf-removal.jpg",
+    alt: "Autumn leaves covering a lawn under trees",
     description:
       "Seasonal cleanups keep your property neat and ready for the changing seasons, with leaf and debris removal, landscape bed cleanup, seasonal trimming, and beds prepared for fresh mulch or new plantings.",
     href: "/services/cleanups",
@@ -48,8 +48,8 @@ const services = [
   },
   {
     title: "Landscape Maintenance",
-    image: "/lawn-3.webp",
-    alt: "Neatly kept front lawn and landscape beds",
+    image: "/maint-page.jpg",
+    alt: "String trimmer cutting grass",
     description:
       "Maintaining an attractive property takes regular attention. From trimming overgrown shrubs to refreshing landscape beds, we help keep residential and commercial outdoor spaces looking their best.",
     href: "/services/maintenance",
