@@ -6,12 +6,18 @@ export const site = {
   name: "Carmelo’s Landscaping",
   legalName: "Carmelo's Landscaping LLC",
   description:
-    "Landscaping, landscape design, planting, hardscaping and seasonal cleanups for homes and businesses in Chester County, PA. Request a quote online.",
+    "Landscaping, landscape design, planting, hardscaping and seasonal cleanups in Coatesville, Downingtown, Exton, Chester Springs and across Chester County, PA. Request a quote online.",
   phone: "+16107622705",
   email: "office@carmelolandscaping.com",
   county: "Chester County, PA",
   towns: ["Coatesville", "Downingtown", "Exton", "Chester Springs"],
 };
+
+/** The towns as running text: "Coatesville, Downingtown, Exton and Chester Springs". */
+export const townList = `${site.towns.slice(0, -1).join(", ")} and ${site.towns.at(-1)}`;
+
+/** "Coatesville, Downingtown, Exton, Chester Springs and across Chester County, PA" */
+export const serviceArea = `${site.towns.join(", ")} and across ${site.county}`;
 
 /** Service pages, in menu order. Used by structured data on the home page. */
 export const services = [

@@ -1,4 +1,5 @@
 import React from 'react'
+import { serviceArea } from '@/lib/site'
 import Link from 'next/link'
 
 const Footer = () => {
@@ -6,7 +7,7 @@ const Footer = () => {
     <div>
       <footer className="footer footer-horizontal footer-center rounded p-10 bg-base-300">
         <p>
-          Landscaping Services & Landscape Design in Chester County, PA.{" "}
+          Landscaping Services & Landscape Design in {serviceArea}.{" "}
           <a className='underline' href="tel:+16107622705">(610) 762-2705</a>
           {" · "}
           <a className='underline' href="mailto:office@carmelolandscaping.com">office@carmelolandscaping.com</a>

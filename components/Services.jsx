@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { serviceArea } from "@/lib/site";
 
 const services = [
     {
@@ -67,8 +68,7 @@ export default function Services({ heading = "Our Services" }) {
             {heading}
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-neutral-600">
-            Professional landscaping for homes and businesses across Chester
-            County, PA.
+            Professional landscaping for homes and businesses in {serviceArea}.
           </p>
         </div>
 
