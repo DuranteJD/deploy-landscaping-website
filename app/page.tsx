@@ -25,7 +25,7 @@ const faqs = [
   {
     question: "Do you work with businesses as well as homes?",
     answer:
-      "Yes. We provide landscaping, landscape design, planting, hardscaping, seasonal cleanups and maintenance for both residential and commercial properties.",
+      "Yes. We provide landscaping, landscape design, planting, seasonal cleanups and maintenance for both residential and commercial properties.",
   },
   {
     question: "How do I get a quote?",
@@ -69,7 +69,7 @@ export default function Home() {
             </h3>
             <p className="mt-10">
               Carmelo’s Landscaping provides reliable landscaping, landscape
-              design, planting, and hardscaping services throughout Chester
+              design, and planting services throughout Chester
               County, Pennsylvania. From landscape installations and mulch to
               seasonal cleanups and outdoor improvements, we help homeowners and
               businesses enhance their properties with quality workmanship and

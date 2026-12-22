@@ -6,7 +6,7 @@ import Image from 'next/image';
 
 const links = [
   { href: "/services/landscaping", label: "Landscaping" },
-  { href: "/services/hardscaping", label: "Hardscaping" },
+  // { href: "/services/hardscaping", label: "Hardscaping" },
   { href: "/services/landscape-design", label: "Design" },
   { href: "/services/planting", label: "Planting" },
   { href: "/services/cleanups", label: "Cleanups" },

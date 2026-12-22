@@ -19,7 +19,7 @@ const page = () => {
   "Outdoor living space concepts",
   "Landscape renovation planning",
   "Material and color coordination",
-  "Planning for new landscaping and hardscaping",
+  "Planning for new landscaping",
 ];
   return (
   <div>

@@ -30,6 +30,8 @@ const services = [
     href: "/services/landscape-design",
     cta: "Landscape Design Info",
   },
+  // Hardscaping is hidden for now. Uncomment to bring the card back.
+  /*
   {
     title: "Hardscaping",
     image: "/hardscaping.jpg",
@@ -39,6 +41,7 @@ const services = [
     href: "/services/hardscaping",
     cta: "Hardscaping Info",
   },
+  */
   {
     title: "Spring & Fall Cleanups",
     image: "/leaf-removal.jpg",

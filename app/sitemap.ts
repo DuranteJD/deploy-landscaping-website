@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 const paths = [
   "/",
   "/services/landscaping",
-  "/services/hardscaping",
+  // "/services/hardscaping",
   "/services/landscape-design",
   "/services/planting",
   "/services/cleanups",
