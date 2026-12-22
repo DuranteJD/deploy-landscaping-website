@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 /** Business facts shared by metadata, structured data, the sitemap and robots. */
 export const site = {
-  url: "https://carmeloslandscaping.com",
+  url: "https://www.carmeloslandscaping.com",
   name: "Carmelo’s Landscaping",
   legalName: "Carmelo's Landscaping LLC",
   description:
