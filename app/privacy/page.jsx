@@ -1,8 +1,6 @@
 import React from "react";
 import { pageMetadata } from "@/lib/site";
 
-// DRAFT: have a lawyer review this page, then remove the draft notice below.
-
 export const metadata = pageMetadata({
   title: "Privacy Policy | Carmelo’s Landscaping",
   description:

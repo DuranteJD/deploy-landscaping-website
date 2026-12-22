@@ -1,10 +1,12 @@
 import React from "react";
-import { pageMetadata } from "@/lib/site";
+import Image from "next/image";
+import JsonLd from "@/components/JsonLd";
+import { pageMetadata, serviceJsonLd } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Landscape Maintenance & Property Improvements | Carmelo’s Landscaping",
+  title: "Landscape Maintenance in Chester County, PA | Carmelo’s Landscaping",
   description:
-    "Landscape maintenance and outdoor improvement projects for residential and commercial customers.",
+    "Landscape maintenance and outdoor improvements for homes and businesses in Chester County, PA: trimming, bed refreshes, clearing and lawn improvements.",
   path: "/services/maintenance",
 });
 
@@ -20,11 +22,18 @@ const services = [
 const page = () => {
   return (
     <div>
+      <JsonLd
+        data={serviceJsonLd({
+          name: "Landscape Maintenance & Property Improvements",
+          description: metadata.description,
+          path: "/services/maintenance",
+        })}
+      />
       {/* Intro */}
       <section className="px-12 py-24 md:py-32">
         <div className="mx-auto max-w-6xl text-center">
           <h1 className="text-sm font-bold uppercase tracking-[0.3em] text-neutral-600">
-            Landscape Maintenance &amp; Property Improvements
+            Landscape Maintenance &amp; Property Improvements in Chester County, PA
           </h1>
 
           <div className="mx-auto mt-16 max-w-4xl">
@@ -45,11 +54,13 @@ const page = () => {
       </section>
 
       {/* Image band (reuses an existing photo) */}
-      <section>
-        <img
+      <section className="relative h-[300px] md:h-[400px] lg:h-[500px]">
+        <Image
           src="/maint-page.jpg"
           alt="Weed wacker hitting grass"
-          className="h-[300px] w-full object-cover object-top md:h-[400px] lg:h-[500px]"
+          fill
+          sizes="100vw"
+          className="object-cover object-top"
         />
       </section>
 

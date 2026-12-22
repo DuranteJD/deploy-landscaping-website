@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const services = [
@@ -75,13 +76,15 @@ export default function Services({ heading = "Our Services" }) {
           {services.map((service) => (
             <div key={service.title} className="flex flex-col ">
               {/* Image */}
-             <div className="h-48 w-full overflow-hidden">
-  <img
-    src={service.image}
-    alt={service.alt}
-    className="h-full w-full object-cover"
-  />
-</div>
+              <div className="relative h-48 w-full overflow-hidden">
+                <Image
+                  src={service.image}
+                  alt={service.alt}
+                  fill
+                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
 
               {/* Heading */}
               <h3 className="mt-8 text-2xl uppercase text-neutral md:text-[1.75rem]">

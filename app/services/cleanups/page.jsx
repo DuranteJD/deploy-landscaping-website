@@ -1,10 +1,12 @@
 import React from "react";
-import { pageMetadata } from "@/lib/site";
+import Image from "next/image";
+import JsonLd from "@/components/JsonLd";
+import { pageMetadata, serviceJsonLd } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Spring & Fall Cleanups | Carmelo’s Landscaping",
+  title: "Spring & Fall Cleanups in Chester County, PA | Carmelo’s Landscaping",
   description:
-    "Seasonal cleanups that help keep your property neat and ready for the changing seasons.",
+    "Spring and fall cleanups in Chester County, PA: leaf and debris removal, bed cleanup and seasonal trimming to keep your property neat.",
   path: "/services/cleanups",
 });
 
@@ -20,11 +22,18 @@ const services = [
 const page = () => {
   return (
     <div>
+      <JsonLd
+        data={serviceJsonLd({
+          name: "Spring & Fall Cleanups",
+          description: metadata.description,
+          path: "/services/cleanups",
+        })}
+      />
       {/* Intro */}
       <section className="px-12 py-24 md:py-32">
         <div className="mx-auto max-w-6xl text-center">
           <h1 className="text-sm font-bold uppercase tracking-[0.3em] text-neutral-600">
-            Spring &amp; Fall Cleanups
+            Spring &amp; Fall Cleanups in Chester County, PA
           </h1>
 
           <div className="mx-auto mt-16 max-w-4xl">
@@ -45,11 +54,13 @@ const page = () => {
       </section>
 
       {/* Image band (reuses an existing photo) */}
-      <section>
-        <img
+      <section className="relative h-[300px] md:h-[400px] lg:h-[500px]">
+        <Image
           src="/leaf-removal.jpg"
           alt="Autumn leaves on the ground"
-          className="h-[300px] w-full object-cover object-bottom md:h-[400px] lg:h-[500px]"
+          fill
+          sizes="100vw"
+          className="object-cover object-bottom"
         />
       </section>
 

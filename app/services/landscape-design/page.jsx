@@ -1,8 +1,10 @@
 import React from "react";
-import { pageMetadata } from "@/lib/site";
+import Image from "next/image";
+import JsonLd from "@/components/JsonLd";
+import { pageMetadata, serviceJsonLd } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Landscape Design | Carmelo’s Landscaping",
+  title: "Landscape Design in Chester County, PA | Carmelo’s Landscaping",
   description:
     "Landscape design in Chester County, PA: bed layouts, plant selection and outdoor living concepts planned around your property and budget.",
   path: "/services/landscape-design",
@@ -21,11 +23,18 @@ const page = () => {
 ];
   return (
   <div>
+    <JsonLd
+      data={serviceJsonLd({
+        name: "Landscape Design",
+        description: metadata.description,
+        path: "/services/landscape-design",
+      })}
+    />
       {/* Intro */}
       <section className="px-12 py-24 md:py-32">
         <div className="mx-auto max-w-6xl text-center">
           <h1 className="text-sm font-bold uppercase tracking-[0.3em] text-neutral-600">
-            Landscape Design
+            Landscape Design in Chester County, PA
           </h1>
 
           <div className="mx-auto mt-16 max-w-4xl">
@@ -47,11 +56,13 @@ const page = () => {
       </section>
 
       {/* Image band (optional, reuses a home page photo) */}
-      <section>
-        <img
+      <section className="relative h-[300px] md:h-[400px] lg:h-[500px]">
+        <Image
           src="/landscape-design.jpg"
           alt="Rock-lined stream bed with rounded evergreen shrubs and a red Japanese maple beside a stone house"
-          className="h-[300px] w-full object-cover md:h-[400px] lg:h-[500px]"
+          fill
+          sizes="100vw"
+          className="object-cover"
         />
       </section>
 

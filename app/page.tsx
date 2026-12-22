@@ -1,8 +1,8 @@
-import Image from "next/image";
 import Script from "next/script";
 import Hero from "../components/Hero";
 import Services from "../components/Services";
-import { pageMetadata, site } from "@/lib/site";
+import JsonLd from "../components/JsonLd";
+import { homeJsonLd, pageMetadata, site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Carmelo’s Landscaping | Landscaping in Chester County, PA",
@@ -10,44 +10,10 @@ export const metadata = pageMetadata({
   path: "/",
 });
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": `${site.url}/#business`,
-  name: site.name,
-  legalName: site.legalName,
-  description: site.description,
-  url: site.url,
-  telephone: site.phone,
-  email: site.email,
-  logo: `${site.url}/logo.webp`,
-  image: `${site.url}/og-image.jpg`,
-  areaServed: [
-    { "@type": "AdministrativeArea", name: site.county },
-    ...site.towns.map((town) => ({ "@type": "City", name: `${town}, PA` })),
-  ],
-  makesOffer: [
-    ["Landscaping", "/services/landscaping"],
-    ["Hardscaping & Outdoor Living", "/services/hardscaping"],
-    ["Landscape Design", "/services/landscape-design"],
-    ["Planting & Plant Installation", "/services/planting"],
-    ["Spring & Fall Cleanups", "/services/cleanups"],
-    ["Landscape Maintenance", "/services/maintenance"],
-  ].map(([name, path]) => ({
-    "@type": "Offer",
-    itemOffered: { "@type": "Service", name, url: `${site.url}${path}` },
-  })),
-};
-
 export default function Home() {
   return (
     <div>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
-        }}
-      />
+      <JsonLd data={homeJsonLd} />
       <Hero />
       <Services />
       <section className="px-10 py-12 md:py-24 bg-base-200">
@@ -80,19 +46,18 @@ export default function Home() {
               <p className="mt-10">
                 Our company pays special attention to the details of every
                 project to ensure the complete satisfaction of each client. Our
-                goal is to enhance the exterior of your home, raise your
-                property value, and beautify your whole neighborhood.
+                goal is to enhance the exterior of your home, improve your
+                property’s curb appeal, and beautify your whole neighborhood.
               </p>
             </div>
 
             <div className="mx-auto max-w-lg">
-              <h3 className="text-2xl">Customer Satisfaction Guaranteed</h3>
+              <h3 className="text-2xl">Focused on Your Satisfaction</h3>
               <p className="mt-10">
                 Your satisfaction is our priority and we strive to provide a
                 service we are proud of. We start every project by providing a
                 thorough consultation to understand your goals and the needs of
-                the project. We do this to guarantee that the project is
-                completed according to your preferences.
+                the job, so the finished project reflects your preferences.
               </p>
             </div>
           </div>
