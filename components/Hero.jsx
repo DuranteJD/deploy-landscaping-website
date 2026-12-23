@@ -8,7 +8,7 @@ const Hero = () => {
       <div className="hero relative min-h-[calc(100vh-4rem)]">
         {/* Decorative backdrop: preloaded because it is the largest image on the page */}
         <Image
-          src="/hardscaping.jpg"
+          src="/landscaping.jpg"
           alt=""
           fill
           preload

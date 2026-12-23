@@ -62,7 +62,7 @@ const services = [
   },
   {
     title: "On-Demand Services",
-    image: "/hardscaping.jpg",
+    image: "/cleanups.jpg",
     alt: "Flagstone patio with stone benches and a center planter, framed by trees and shade plants",
     description:
       "Need help with your property without a recurring maintenance plan? We offer individual visits throughout the year for seasonal trimming, garden bed maintenance, brush removal, outdoor cleanups, and yard waste hauling.",

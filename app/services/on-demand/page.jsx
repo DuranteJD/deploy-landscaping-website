@@ -56,7 +56,7 @@ const page = () => {
       {/* Image band (reuses an existing photo) */}
       <section className="relative h-[300px] md:h-[400px] lg:h-[500px]">
         <Image
-          src="/hardscaping.jpg"
+          src="/cleanups.jpg"
           alt="Flagstone patio with stone benches and a center planter, framed by trees and shade plants"
           fill
           sizes="100vw"
