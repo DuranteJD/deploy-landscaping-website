@@ -10,6 +10,7 @@ const paths = [
   "/services/planting",
   "/services/cleanups",
   "/services/maintenance",
+  "/services/on-demand",
   "/privacy",
   "/terms",
 ];

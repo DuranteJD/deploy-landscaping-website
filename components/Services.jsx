@@ -60,6 +60,15 @@ const services = [
     href: "/services/maintenance",
     cta: "Maintenance Info",
   },
+  {
+    title: "On-Demand Services",
+    image: "/hardscaping.jpg",
+    alt: "Flagstone patio with stone benches and a center planter, framed by trees and shade plants",
+    description:
+      "Need help with your property without a recurring maintenance plan? We offer individual visits throughout the year for seasonal trimming, garden bed maintenance, brush removal, outdoor cleanups, and yard waste hauling.",
+    href: "/services/on-demand",
+    cta: "On-Demand Info",
+  },
 ];
 
 export default function Services({ heading = "Our Services" }) {

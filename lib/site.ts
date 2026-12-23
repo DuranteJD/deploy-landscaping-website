@@ -27,6 +27,7 @@ export const services = [
   { name: "Planting & Plant Installation", path: "/services/planting" },
   { name: "Spring & Fall Cleanups", path: "/services/cleanups" },
   { name: "Landscape Maintenance", path: "/services/maintenance" },
+  { name: "On-Demand Property Services", path: "/services/on-demand" },
 ];
 
 const businessId = `${site.url}/#business`;

@@ -11,6 +11,7 @@ const links = [
   { href: "/services/planting", label: "Planting" },
   { href: "/services/cleanups", label: "Cleanups" },
   { href: "/services/maintenance", label: "Maintenance" },
+  { href: "/services/on-demand", label: "On-Demand" },
 ];
 
 const Navbar = () => {
